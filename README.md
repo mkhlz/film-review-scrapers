@@ -78,3 +78,7 @@ python json_converter.py
 ```
 
 Each `<name>.csv` (read as `utf-8-sig` with empty values filled as `""`) is written to `<name>.json`.
+
+## License
+
+Licensed under the [GNU General Public License v3.0 (GPL-3.0)](LICENSE).
